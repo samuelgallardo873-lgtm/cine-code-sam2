@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --accent-color: #ff3e3e; /* Rojo Neón */
+  --velvet-gradient: linear-gradient(45deg, #ff3e3e, #7a0000);
+  --gold-color: #d4af37;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+
+.brand-font{
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 2.2rem;
+      letter-spacing: 3px;
+      
+}
+.navbar-dark-new{
+    background-color: rgba(0, 0, 0, 0.95)
+}
+
+.navbar-brand{
+    background: var(--velvet-gradient);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Botón con tu color de acento */
+.btn-accent {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+}
+
+.btn-accent:hover {
+    background-color: #d63333; /* Un rojo un poco más oscuro al pasar el mouse */
+    color: white;
+}
+
+/* Aplicar el gradiente al logo del footer específicamente */
+.footer-brand {
+    background: var(--velvet-gradient);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* Ajustes para los inputs dark */
+.form-control::placeholder {
+    color: #6c757d;
+}
+
+.form-control:focus {
+    background-color: rgba(255,255,255,0.05);
+    border-color: var(--accent-color);
+    box-shadow: none;
+    color: white;
+}
+
+
+  .resaltado {
+    color: var(--accent-color);
+  }
+
+  .dorado{
+    color: var(--gold-color);
+  }
